@@ -1,0 +1,8 @@
+{
+  "name": "SMP Negeri 2 Darmaraja",
+  "description": "Website Resmi SMP Negeri 2 Darmaraja, Jalan Pataruman, Desa Neglasari, Kecamatan Darmaraja, Kabupaten Sumedang, Provinsi Jawa Barat. Pusat informasi, publikasi, dokumentasi, dan layanan sumber belajar digital sekolah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
